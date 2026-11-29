@@ -1,0 +1,4 @@
+GitHub repository: https://github.com/Chanuda2k2/pneumonia-cnn-medmnist
+
+Main notebook: pneumonia_cnn_medmnist.ipynb (open with the "Open in Colab" badge in the README)
+Student: Chanuda Peiris (student ID: 2329806)
