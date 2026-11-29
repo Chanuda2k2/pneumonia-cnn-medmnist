@@ -1,0 +1,13 @@
+outputs/data/
+__pycache__/
+.ipynb_checkpoints/
+streamlit.log
+github_upload/
+.venv/
+github_upload.zip
+.DS_Store
+.claude/
+# personal files, not part of the submission
+Study_Guide_Pneumonia_CNN.pdf
+CLAUDE_CODE_PROMPT.md
+brief/
