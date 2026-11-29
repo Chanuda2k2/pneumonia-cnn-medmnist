@@ -49,7 +49,7 @@ In Colab, section 8.2 starts the app and prints a link. **If that link stays on 
 
 ![Streamlit app](outputs/figures/streamlit_app.png)
 
-*The Streamlit demo with `sample_xrays/test_pneumonia_230.png`: probability of pneumonia, decision and Grad-CAM overlay.*
+*The Streamlit demo with `sample_xrays/test_pneumonia_230.png`, a test image that the model classifies with very high confidence (chosen as a clear demo example). It shows the probability of pneumonia, the decision and the Grad-CAM overlay. "100.0%" is the model's confidence for this one image, not its accuracy; on the whole test set the final model (DenseNet121 + TTA) still makes 26 errors out of 624 images at threshold 0.5.*
 
 ## 4. Results (test set, official PneumoniaMNIST split, 624 images)
 | Model | Test AUC | Accuracy | Sensitivity | Specificity |
@@ -84,5 +84,7 @@ In Colab, section 8.2 starts the app and prints a link. **If that link stays on 
 * **PneumoniaMNIST** (MedMNIST v2): Yang et al., *Scientific Data* 10, 41 (2023). Licence **CC BY 4.0**. Source images: Kermany et al., *Cell* 172(5) (2018).
 * Pre-trained weights from **timm** (Wightman, 2019): `resnet50.tv_in1k`, `densenet121.tv_in1k`, `efficientnet_b0.ra_in1k`, `deit_small_patch16_224.fb_in1k`.
 
-## 7. Use of AI tools
-As the coursework brief allows, an AI coding assistant (Claude, Anthropic) helped write and structure the code and the Markdown explanations. The author ran all experiments, checked the results, and reviewed and edited the interpretation. The commit history of this repository shows how the work developed.
+## 7. Author and use of AI tools
+**Author:** Chanuda Peiris (student ID: 2329806). The author ran all experiments on Google Colab, checked the results against the saved outputs, and reviewed the analysis and conclusions.
+
+As the coursework brief permits, an AI coding assistant was used as a support tool for parts of the code and documentation (declared in §11.2 of the notebook).
